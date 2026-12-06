@@ -43,7 +43,7 @@ For the N6MUD Station Bridge and Thetis setup, enable **Relay to local UDP 9389*
 From the repository in Windows PowerShell:
 
 ```powershell
-& "$env:WINDIR/Microsoft.NET/Framework64/v4.0.30319/csc.exe" /nologo /target:winexe /out:LP100A-Pi.exe /r:System.Xml.Linq.dll /r:System.Windows.Forms.dll /r:System.Drawing.dll MeterWindow.cs
+& "$env:WINDIR/Microsoft.NET/Framework64/v4.0.30319/csc.exe" /nologo /target:winexe /win32icon:images/radio.ico /out:LP100A-Pi.exe /r:System.Xml.Linq.dll /r:System.Windows.Forms.dll /r:System.Drawing.dll MeterWindow.cs
 ```
 
 The Pi service and Windows client are independent implementations based on inspection of the installed OE3IDE bridge version 1.0.11. [Original bridge by OE3IDE](https://www.oe3ide.com/lp100-udp-bridge/)
