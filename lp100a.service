@@ -1,0 +1,14 @@
+[Unit]
+Description=LP-100A network meter
+
+[Service]
+DynamicUser=yes
+SupplementaryGroups=dialout
+EnvironmentFile=/etc/default/lp100a
+ExecStart=/usr/bin/python3 -u /opt/lp100a/bridge.py
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target
