@@ -20,6 +20,11 @@ Set DEVICE to the adapter path shown above, or use its tty device such as /dev/t
 ```sh
 sudo systemctl daemon-reload
 sudo systemctl enable --now lp100a.service
+```
+
+Run the `enable --now` command only once. It starts the service immediately and configures the Pi to start it automatically on every boot until you disable it. To verify the boot setting, run `systemctl is-enabled lp100a.service` and check that it prints `enabled`.
+
+```sh
 systemctl status lp100a.service
 curl -i http://localhost:8100/meter.xml
 hostname -I
